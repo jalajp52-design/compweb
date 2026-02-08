@@ -1,0 +1,7 @@
+- [x] Create data.json with product data
+- [x] Create style.css with minimal styles
+- [x] Create index.html (Home page)
+- [x] Create register.html and register.js
+- [x] Create login.html and login.js
+- [x] Create products.html and products.js
+- [x] Create order.html

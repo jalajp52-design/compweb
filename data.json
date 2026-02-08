@@ -1,0 +1,65 @@
+[
+  {
+    "id": 1,
+    "name": "Dusty Rose Sequin Lehenga",
+    "image": "images/WhatsApp Image 2026-02-08 at 13.13.13 (1).jpeg",
+    "price": 45000,
+    "description": "A sophisticated dusty rose lehenga featuring intricate linear sequin embroidery and a plunging neckline blouse, complete with a sheer floor-length cape."
+  },
+  {
+    "id": 2,
+    "name": "Crimson Satin Mermaid Lehenga",
+    "image": "images/WhatsApp Image 2026-02-08 at 13.13.13 (2).jpeg",
+    "price": 38000,
+    "description": "Vibrant crimson red lehenga with a structured mermaid-cut skirt and a heavily embellished pearl and stone-work halter-neck choli."
+  },
+  {
+    "id": 3,
+    "name": "Multicolor Geometric Mosaic Lehenga",
+    "image": "images/WhatsApp Image 2026-02-08 at 13.13.14 (1).jpeg",
+    "price": 52000,
+    "description": "A vibrant ivory-based lehenga featuring colorful geometric glass-work and mirror embroidery, paired with a matching structured bustier and dupatta."
+  },
+  {
+    "id": 4,
+    "name": "Blush Pink Heart-Embellished Lehenga",
+    "image": "images/WhatsApp Image 2026-02-08 at 13.13.14 (2).jpeg",
+    "price": 60000,
+    "description": "A whimsical blush pink lehenga featuring a signature bow-shaped blouse and a voluminous skirt adorned with 3D pearl hearts and draped pearl strings."
+  },
+  {
+    "id": 5,
+    "name": "Sunflower Garden Couture Lehenga",
+    "image": "images/WhatsApp Image 2026-02-08 at 13.13.15 (1).jpeg",
+    "price": 55000,
+    "description": "An artistic lehenga featuring hand-painted and sequined sunflower motifs with forest green leaf embroidery on a dark base."
+  },
+  {
+    "id": 6,
+    "name": "Floral Mosaic Sequin Lehenga",
+    "image": "images/WhatsApp Image 2026-02-08 at 13.13.16.jpeg",
+    "price": 48000,
+    "description": "A rich, textured lehenga featuring 3D floral appliqués in pink and gold, accented with deep blue borders and heavy stone detailing."
+  },
+  {
+    "id": 7,
+    "name": "Midnight Sequin Gown Collection",
+    "image": "images/WhatsApp Image 2026-02-08 at 13.13.16 (1).jpeg",
+    "price": 25000,
+    "description": "A collection of evening wear featuring floor-length gowns in emerald green and black, heavily embellished with shimmering sequins and corset-style bodices."
+  },
+  {
+    "id": 8,
+    "name": "Royal Heritage Bridal Collection",
+    "image": "images/WhatsApp Image 2026-02-08 at 13.13.16 (2).jpeg",
+    "price": 75000,
+    "description": "A display of luxury bridal wear featuring heavy Zardosi work, traditional silk embroidery, and vibrant palettes of Rani pink, royal purple, and orange."
+  },
+  {
+    "id": 9,
+    "name": "Rose Gold Scalloped Lehenga",
+    "image": "images/WhatsApp Image 2026-02-08 at 13.13.14.jpeg",
+    "price": 42000,
+    "description": "An elegant rose gold mermaid-style lehenga with delicate scalloped pearl embroidery and a matching sheer cape."
+  }
+]
